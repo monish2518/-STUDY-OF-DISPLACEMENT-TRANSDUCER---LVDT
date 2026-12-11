@@ -7,7 +7,8 @@ OBJECTIVE:
 2. Study of signal conditioning circuit.
 3. Study of LVDT as transducer.
 
-Apparatus Required
+Apparatus Required:
+
 <img width="620" height="167" alt="image" src="https://github.com/user-attachments/assets/6fb40928-c719-4422-8968-c8c13cffcb7f" />
 
 Circuit Diagram:
@@ -31,5 +32,9 @@ voltages are noted down.
 <img width="575" height="457" alt="image" src="https://github.com/user-attachments/assets/99a3dafe-99f5-4b37-ba07-2c82b84cb5bd" />
 
 RESULT:
+
+<img width="1907" height="1027" alt="image" src="https://github.com/user-attachments/assets/44937605-2d0e-40a9-91c2-710a670b3b24" />
+
+<img width="1915" height="1032" alt="image" src="https://github.com/user-attachments/assets/03a04b9a-9f16-44a2-8dca-27c657a4b4dc" />
 
 
